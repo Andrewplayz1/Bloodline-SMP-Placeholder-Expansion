@@ -1,4 +1,4 @@
-## This Github has been archived due to Bloodline SMP Plugin having built in PlaceholderAPI Support
+# This Github has been archived due to Bloodline SMP Plugin having built in PlaceholderAPI Support
 
 # 🩸 Bloodline SMP — PlaceholderAPI Expansion
 
