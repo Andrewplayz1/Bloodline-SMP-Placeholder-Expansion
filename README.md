@@ -1,3 +1,5 @@
+## This Github has been archived due to Bloodline SMP Plugin having built in PlaceholderAPI Support
+
 # 🩸 Bloodline SMP — PlaceholderAPI Expansion
 
 A custom [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) expansion for **Bloodline SMP**.
